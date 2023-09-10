@@ -5,7 +5,7 @@ This lab involved examining ping requests and replies within Wireshark, in order
 # Helpful steps (Wireshark)
 * Know the diffirences betweenn ICMP, UDP, and TCP. Headers will change to reflect type of protocol.
 ## Finding MAC Addresses:
-#Observing Pinging the default gateway:
+# Observing Pinging the default gateway:
 * acquire default gateway using ipconfig /all
 * start packet capture on wireshark
 * ping default gateway
