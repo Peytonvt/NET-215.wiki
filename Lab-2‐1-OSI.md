@@ -10,6 +10,16 @@ This lab involved examining ping requests and replies within Wireshark, in order
 * start packet capture on wireshark
 * ping default gateway
 * observe packets and stop capture when ping completes.
+### Inspecting Results
+* Click on ethernet header
+* Find Source and Destination Addresses
+* Source and Destination MAC's = NIC MAC's
+## Pinging outside LAN
+* Repeat steps above, 
+* Instead of inspecting Ethernet header inspect IPv4
+* Source and Destination IP's correspond to MAC's 
+
+
 
 
 
