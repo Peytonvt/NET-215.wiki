@@ -26,7 +26,7 @@ This lab involved examining ping requests and replies within Wireshark, in order
 * First 6 bytes indicate destination MAC
 
 ### Helpful Terms:
-*** ping ***
+`ping`
 
 
 
