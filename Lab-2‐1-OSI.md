@@ -18,6 +18,16 @@ This lab involved examining ping requests and replies within Wireshark, in order
 * Repeat steps above, 
 * Instead of inspecting Ethernet header inspect IPv4
 * Source and Destination IP's correspond to MAC's 
+## Inspecting headers for more information
+* Identify field information
+* What fields corespond with what data?
+* EtherType = next layers header type
+* Protocol Field - next layers header protocol type
+* First 6 bytes indicate destination MAC
+
+### Helpful Terms:
+*** ping ***
+
 
 
 
