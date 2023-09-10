@@ -26,9 +26,9 @@ This lab involved examining ping requests and replies within Wireshark, in order
 * First 6 bytes indicate destination MAC
 
 ### Helpful Terms:
-`ping, used to test connection to a domain`
-`MAC, a unique address used to identify hardware`
-`Header, a block of data containing information or instructions`
+* `ping, used to test connection to a domain`
+* `MAC, a unique address used to identify hardware`
+* `Header, a block of data containing information or instructions`
 
 
 
